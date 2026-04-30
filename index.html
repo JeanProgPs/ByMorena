@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>By Morena Brechó | Garimpos Selecionados</title>
+    <meta name="description" content="Loja on-line de desapego pessoal e garimpos selecionados. Roupas e acessórios novas e semi-novas. Envio para todo o Brasil.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">By Morena</a>
+            <nav class="categories-navbar d-none-mobile" style="border: none; padding: 0;">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#produtos">Garimpos</a>
+                <a href="https://chat.whatsapp.com/IY3ah9ja6I49zhtxqs9FpM?mode=gi_t" target="_blank" class="sale-link"><i class="fa-brands fa-whatsapp"></i> Promoções</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Abrir carrinho">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-banner">
+        <div class="hero-banner-content">
+            <span class="hero-badge">Moda Sustentável & Chic</span>
+            <h2>Seu Estilo, <br>Nossa Curadoria.</h2>
+            <p>Desapego pessoal e garimpos selecionados. Roupas e acessórios novas e semi-novas para realçar a sua beleza.</p>
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                <a href="#produtos" class="btn btn-primary">Ver Garimpos <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://chat.whatsapp.com/IY3ah9ja6I49zhtxqs9FpM?mode=gi_t" target="_blank" class="btn btn-whatsapp-outline"><i class="fa-brands fa-whatsapp"></i> Grupo VIP</a>
+            </div>
+        </div>
+        <div class="hero-banner-image">
+            <img src="img/hero-image.jpg" alt="Moda By Morena">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about-simplified">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h2>Sobre a By Morena</h2>
+            <p style="max-width: 600px; margin: 1rem auto; color: var(--text-secondary);">Nascida em Teresópolis - RJ, a By Morena Brechó é mais do que uma loja de roupas. Somos um espaço dedicado ao consumo consciente, oferecendo peças únicas com curadoria especial.</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <i class="fa-solid fa-leaf"></i>
+                <h4>Moda Sustentável</h4>
+                <p>Consumo consciente e peças que ganham uma nova vida.</p>
+            </div>
+            <div class="about-card">
+                <i class="fa-solid fa-gem"></i>
+                <h4>Peças Únicas</h4>
+                <p>Curadoria especial para você encontrar seu estilo exclusivo.</p>
+            </div>
+            <div class="about-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h4>Envio p/ todo Brasil</h4>
+                <p>Receba seus garimpos no conforto da sua casa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produtos" class="products-section">
+        <div class="section-header">
+            <h2>Nossos Garimpos</h2>
+            <p>Peças selecionadas com amor e exclusividade.</p>
+        </div>
+        
+        <!-- Product Grid rendered by JS -->
+        <div class="products-grid" id="products-grid">
+            <!-- Items injected here -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>By Morena</h3>
+                <p>Loja on-line de desapego pessoal e garimpos selecionados.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Siga-nos</h4>
+                <a href="https://www.instagram.com/morenas_brecho/" target="_blank"><i class="fa-brands fa-instagram"></i> @morenas_brecho</a>
+                <a href="https://chat.whatsapp.com/IY3ah9ja6I49zhtxqs9FpM?mode=gi_t" target="_blank"><i class="fa-brands fa-whatsapp"></i> Grupo de Promoções</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Teresópolis - RJ</p>
+                <p><i class="fa-solid fa-truck"></i> Enviamos para todo Brasil</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 By Morena Brechó. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button class="close-cart" id="close-cart-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+            <div class="empty-cart-msg">Seu carrinho está vazio.</div>
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button class="btn btn-whatsapp" id="checkout-btn" disabled>
+                <i class="fa-brands fa-whatsapp"></i> Finalizar no WhatsApp
+            </button>
+            <p class="checkout-note">Você será redirecionado para o nosso WhatsApp para concluir o pagamento e combinar a entrega.</p>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
